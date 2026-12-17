@@ -1,0 +1,6 @@
+/.data/
+/.release/
+/.venv/
+/runs/
+__pycache__/
+*.py[cod]

@@ -1,0 +1,14 @@
+{
+  "protocol_sha256": "e244216a7b5789e52c4b1fa53bef82726aedea46f0995b8b7f4db1cb79b54b80",
+  "training_checkpoint_sha256": "ecbd8299af7cfd0a8854ac100162e4931bc489eafae58a7a11f729da80cf34ee",
+  "candidate": {
+    "id": "trained_threshold",
+    "family": "pilot_threshold",
+    "type_gains": {},
+    "threshold_shift_v": -0.00027905096067115664,
+    "bias_a": 0.0
+  },
+  "selection": "Single predeclared candidate; no tuning after development",
+  "development_mean_huber": 0.01531553394458956,
+  "frozen_before_locked": true
+}

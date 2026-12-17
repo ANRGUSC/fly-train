@@ -1,0 +1,147 @@
+{
+  "release": "FlyWire FAFB v783",
+  "source_sha256": {
+    "neurons.csv.gz": "6a6b3759e635f0f35a677d169052362131ec61d95f55919298b55c43fce4e719",
+    "consolidated_cell_types.csv.gz": "8aba246d71dc40361677493629972ce3883048c3d02010adc42bda22962a1a2d",
+    "classification.csv.gz": "e946b552f4056dfc977707be0674609832c3f64332a22d69dc0d9615e7aae663",
+    "connections.csv.gz": "d49dd692e59e153aa3c83f5257bfc0eff51247b86d7bb183386c6d1622c70fc9"
+  },
+  "neuron_table_sha256": "478bf160b7d031810c5152593dc4d0e6a1b616018d3727ed6f244ca9a6c36c80",
+  "connections_table_sha256": "d49dd692e59e153aa3c83f5257bfc0eff51247b86d7bb183386c6d1622c70fc9",
+  "graph_sha256": "2179f9e58dac10ea204d3fef00b46e5e2f74bbf1ae3b06b06b191c1ff3198a97",
+  "weight_mode": "edge_counts",
+  "node_count": 139255,
+  "coalesced_edge_count": 2700513,
+  "edge_direction": "pre_root_id to post_root_id",
+  "signed_weight_rule": "GABA/GLUT negative; other annotations positive; count weights",
+  "dng02": [
+    {
+      "root_id": "720575940610863310",
+      "side": "right",
+      "index": 10050
+    },
+    {
+      "root_id": "720575940612014131",
+      "side": "left",
+      "index": 12909
+    },
+    {
+      "root_id": "720575940612804606",
+      "side": "right",
+      "index": 15353
+    },
+    {
+      "root_id": "720575940613668620",
+      "side": "left",
+      "index": 18218
+    },
+    {
+      "root_id": "720575940613793170",
+      "side": "left",
+      "index": 18597
+    },
+    {
+      "root_id": "720575940615679282",
+      "side": "right",
+      "index": 24738
+    },
+    {
+      "root_id": "720575940617498507",
+      "side": "right",
+      "index": 31246
+    },
+    {
+      "root_id": "720575940617922439",
+      "side": "right",
+      "index": 32945
+    },
+    {
+      "root_id": "720575940622042603",
+      "side": "left",
+      "index": 52948
+    },
+    {
+      "root_id": "720575940622681864",
+      "side": "left",
+      "index": 56640
+    },
+    {
+      "root_id": "720575940622910188",
+      "side": "right",
+      "index": 57900
+    },
+    {
+      "root_id": "720575940625144061",
+      "side": "right",
+      "index": 70445
+    },
+    {
+      "root_id": "720575940625482954",
+      "side": "right",
+      "index": 72007
+    },
+    {
+      "root_id": "720575940626278129",
+      "side": "left",
+      "index": 76038
+    },
+    {
+      "root_id": "720575940626377349",
+      "side": "left",
+      "index": 76541
+    },
+    {
+      "root_id": "720575940626904219",
+      "side": "left",
+      "index": 79439
+    },
+    {
+      "root_id": "720575940627414887",
+      "side": "right",
+      "index": 82693
+    },
+    {
+      "root_id": "720575940627850622",
+      "side": "left",
+      "index": 85162
+    },
+    {
+      "root_id": "720575940628942586",
+      "side": "left",
+      "index": 91491
+    },
+    {
+      "root_id": "720575940630289804",
+      "side": "left",
+      "index": 98344
+    },
+    {
+      "root_id": "720575940630492714",
+      "side": "right",
+      "index": 99358
+    },
+    {
+      "root_id": "720575940632573887",
+      "side": "right",
+      "index": 109569
+    },
+    {
+      "root_id": "720575940639201443",
+      "side": "left",
+      "index": 127174
+    },
+    {
+      "root_id": "720575940641305229",
+      "side": "left",
+      "index": 131205
+    },
+    {
+      "root_id": "720575940647964281",
+      "side": "right",
+      "index": 136786
+    }
+  ],
+  "root_id_to_index_sha256": "328a38b51de4c7c77085d40f8df268dfae58295a938353350642e38733948332",
+  "root_id_to_index_file": "data/provenance/root_id_to_index.csv.gz",
+  "root_id_to_index_file_sha256": "329d7849a97c06c8e981ca2fceca3450f3c62f7a59dcb3b0624a8f7ddbc7858a"
+}

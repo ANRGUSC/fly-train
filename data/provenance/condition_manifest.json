@@ -1,0 +1,135 @@
+{
+  "source": "data/namiki_2022/fig4D_dataset.hdf5",
+  "source_sha256": "1dadcd5de2167113dea779a87e2a0f95a1f7d3131424f9388d1d83591a104253",
+  "excluded_unmapped_group": "fig4D Llr",
+  "conditions": [
+    {
+      "condition": "yaw_right",
+      "source_group": "fig4D Y-",
+      "time_range_s": [
+        -2.01385,
+        5.026150000000007
+      ],
+      "time_points": 89,
+      "left_dataset": "yFLgrandMn",
+      "right_dataset": "yFRgrandMn",
+      "trace_columns_left": 66,
+      "trace_columns_right": 66,
+      "independent_fly_count": null,
+      "uncertainty_note": "Trace columns lack verified independent fly identities",
+      "target": "Published condition mean calcium trace; no per-texture target"
+    },
+    {
+      "condition": "yaw_left",
+      "source_group": "fig4D Y+",
+      "time_range_s": [
+        -2.01385,
+        5.026150000000007
+      ],
+      "time_points": 89,
+      "left_dataset": "yFLgrandMn",
+      "right_dataset": "yFRgrandMn",
+      "trace_columns_left": 68,
+      "trace_columns_right": 68,
+      "independent_fly_count": null,
+      "uncertainty_note": "Trace columns lack verified independent fly identities",
+      "target": "Published condition mean calcium trace; no per-texture target"
+    },
+    {
+      "condition": "roll_right",
+      "source_group": "fig4D R-",
+      "time_range_s": [
+        -2.01385,
+        5.026150000000007
+      ],
+      "time_points": 89,
+      "left_dataset": "yFLgrandMn",
+      "right_dataset": "yFRgrandMn",
+      "trace_columns_left": 43,
+      "trace_columns_right": 43,
+      "independent_fly_count": null,
+      "uncertainty_note": "Trace columns lack verified independent fly identities",
+      "target": "Published condition mean calcium trace; no per-texture target"
+    },
+    {
+      "condition": "roll_left",
+      "source_group": "fig4D R+",
+      "time_range_s": [
+        -2.01385,
+        5.026150000000007
+      ],
+      "time_points": 89,
+      "left_dataset": "yFLgrandMn",
+      "right_dataset": "yFRgrandMn",
+      "trace_columns_left": 49,
+      "trace_columns_right": 49,
+      "independent_fly_count": null,
+      "uncertainty_note": "Trace columns lack verified independent fly identities",
+      "target": "Published condition mean calcium trace; no per-texture target"
+    },
+    {
+      "condition": "pitch_down",
+      "source_group": "fig4D P-",
+      "time_range_s": [
+        -2.01385,
+        5.026150000000007
+      ],
+      "time_points": 89,
+      "left_dataset": "yFLgrandMn",
+      "right_dataset": "yFRgrandMn",
+      "trace_columns_left": 50,
+      "trace_columns_right": 50,
+      "independent_fly_count": null,
+      "uncertainty_note": "Trace columns lack verified independent fly identities",
+      "target": "Published condition mean calcium trace; no per-texture target"
+    },
+    {
+      "condition": "pitch_up",
+      "source_group": "fig4D P+",
+      "time_range_s": [
+        -2.01385,
+        5.026150000000007
+      ],
+      "time_points": 89,
+      "left_dataset": "yFLgrandMn",
+      "right_dataset": "yFRgrandMn",
+      "trace_columns_left": 40,
+      "trace_columns_right": 40,
+      "independent_fly_count": null,
+      "uncertainty_note": "Trace columns lack verified independent fly identities",
+      "target": "Published condition mean calcium trace; no per-texture target"
+    },
+    {
+      "condition": "progressive",
+      "source_group": "fig4D Pg",
+      "time_range_s": [
+        -2.01385,
+        5.026150000000007
+      ],
+      "time_points": 89,
+      "left_dataset": "yFLgrandMn",
+      "right_dataset": "yFRgrandMn",
+      "trace_columns_left": 103,
+      "trace_columns_right": 103,
+      "independent_fly_count": null,
+      "uncertainty_note": "Trace columns lack verified independent fly identities",
+      "target": "Published condition mean calcium trace; no per-texture target"
+    },
+    {
+      "condition": "regressive",
+      "source_group": "fig4D Rg",
+      "time_range_s": [
+        -2.01385,
+        5.026150000000007
+      ],
+      "time_points": 89,
+      "left_dataset": "yFLgrandMn",
+      "right_dataset": "yFRgrandMn",
+      "trace_columns_left": 110,
+      "trace_columns_right": 110,
+      "independent_fly_count": null,
+      "uncertainty_note": "Trace columns lack verified independent fly identities",
+      "target": "Published condition mean calcium trace; no per-texture target"
+    }
+  ]
+}

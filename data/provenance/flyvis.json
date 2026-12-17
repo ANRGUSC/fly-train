@@ -1,0 +1,13 @@
+{
+  "graph_sha256": "2179f9e58dac10ea204d3fef00b46e5e2f74bbf1ae3b06b06b191c1ff3198a97",
+  "mapping_sha256": "e9aa6a2b21c748d9c33de10df9212a9e4f880716f1016c8ae7aa0f9aba2643ff",
+  "source_flyvis_checkpoint": "flow/0000/001",
+  "flyvis_version": "1.2.0",
+  "best_checkpoint_sha256": "f351b025e25fc02e6ab9e2a80f6fd641fc62f5b3f33210e0a2318af5cc0614ae",
+  "network_metadata_sha256": "2aa8a9505324c82bbb4011ee2f7c375b5f8b1bddde1a5281e038baecf91fc5dd",
+  "coordinate_rule": "neg_p_both",
+  "target_count": 11822,
+  "unique_flyvis_source_count": 4629,
+  "left_count": 5901,
+  "right_count": 5921
+}

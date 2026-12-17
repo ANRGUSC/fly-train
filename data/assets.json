@@ -1,0 +1,82 @@
+{
+  "release": "trial6-pilot-v1",
+  "repository": "ANRGUSC/fly-train",
+  "assets": {
+    "flywire-v783.zip": {
+      "sha256": "507338635eb5904a0dc7df29aca3cd7d9184ce6bea9a88d637f9bf6dced88ce0",
+      "bytes": 53484091,
+      "members": {
+        "flywire783/connections.csv.gz": {
+          "sha256": "d49dd692e59e153aa3c83f5257bfc0eff51247b86d7bb183386c6d1622c70fc9",
+          "bytes": 50289304
+        },
+        "flywire783/fly_neurons_real.csv.gz": {
+          "sha256": "478bf160b7d031810c5152593dc4d0e6a1b616018d3727ed6f244ca9a6c36c80",
+          "bytes": 2622282
+        },
+        "flywire783/column_assignment.csv.gz": {
+          "sha256": "bdf4ce7f62cc63493d53eefad3816ff2dfd08b190e97b35a492e0e453df2f0f6",
+          "bytes": 462838
+        },
+        "flywire783/archive_783_left.csv": {
+          "sha256": "d894e9fc6db531b11d3b6c6b2ef508185f1ec1a0ee35dc6715f7ee1358d30115",
+          "bytes": 54010
+        },
+        "flywire783/archive_783_right.csv": {
+          "sha256": "bb2f8e035c03e53e6bf5891ce7bbcaf5ebf8ebbb47a7d89981c945fd29e4ce5f",
+          "bytes": 54933
+        }
+      }
+    },
+    "trial6-training.zip": {
+      "sha256": "99762e576cf02e2373cee0d605686810797e537518d96785b3bb46f617b4b2a7",
+      "bytes": 259284549,
+      "members": {
+        "visual/training/630001.npz": {
+          "sha256": "b5c008766f3725ff533c0d20bf9e1543ef686f2b2fa1228878c9d158e9a81654",
+          "bytes": 64999352
+        },
+        "visual/training/630002.npz": {
+          "sha256": "c356d6cc44944a0ec4353c9668d1852762a8fbba0fe512b4445191c12d1fb0c1",
+          "bytes": 64735040
+        },
+        "visual/training/630003.npz": {
+          "sha256": "e588ba2d7578c0b425927d882db258137eff48ab3dce0749a2ab69c44486b2a6",
+          "bytes": 64938186
+        },
+        "visual/training/630004.npz": {
+          "sha256": "b1934d3782b2c1a4c72e4f98adb2b1c6ee462c17164469a32938b4a71358aeed",
+          "bytes": 64611437
+        }
+      }
+    },
+    "trial6-development.zip": {
+      "sha256": "5e20a63fe5624bebcb20b6f5be90fb1fa61b3983c26df168742be91762421eef",
+      "bytes": 129235391,
+      "members": {
+        "visual/development/630101.npz": {
+          "sha256": "370c34e8b68d121247797407a4355201d7b2fe5bbea196181c5aad58b817d061",
+          "bytes": 64737888
+        },
+        "visual/development/630102.npz": {
+          "sha256": "8caf5ee66aebbaf8289a1622f76b309473437213514bd5ed829688123d2f8a6e",
+          "bytes": 64497213
+        }
+      }
+    },
+    "trial6-locked.zip": {
+      "sha256": "6a4abe7e281157d9acfac2de42f90be523fe50355b6134d9b590c88606d72ea8",
+      "bytes": 168709529,
+      "members": {
+        "visual/locked/630201.npz": {
+          "sha256": "4b542190750ce66c001ac487dd0cec5ab4b541383ffae4267fbae13cb0372142",
+          "bytes": 84237416
+        },
+        "visual/locked/630202.npz": {
+          "sha256": "d8cf726fe6df1a62ca01ac4026b1d8a8c8e29043709619fa808e0ecfac810628",
+          "bytes": 84471843
+        }
+      }
+    }
+  }
+}

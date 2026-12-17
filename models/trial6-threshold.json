@@ -1,0 +1,7 @@
+{
+  "id": "trained_threshold",
+  "family": "pilot_threshold",
+  "type_gains": {},
+  "threshold_shift_v": -0.00027905096067115664,
+  "bias_a": 0.0
+}

@@ -1,0 +1,27 @@
+{
+  "dataset": "FlyWire FAFB v783",
+  "prepared_at": "2026-10-07T21:19:20.078019+00:00",
+  "sources": {
+    "neurons.csv.gz": "https://storage.googleapis.com/flywire-data/codex/data/fafb/783/neurons.csv.gz",
+    "consolidated_cell_types.csv.gz": "https://storage.googleapis.com/flywire-data/codex/data/fafb/783/consolidated_cell_types.csv.gz",
+    "classification.csv.gz": "https://storage.googleapis.com/flywire-data/codex/data/fafb/783/classification.csv.gz",
+    "connections.csv.gz": "https://storage.googleapis.com/flywire-data/codex/data/fafb/783/connections.csv.gz"
+  },
+  "source_sha256": {
+    "neurons.csv.gz": "6a6b3759e635f0f35a677d169052362131ec61d95f55919298b55c43fce4e719",
+    "consolidated_cell_types.csv.gz": "8aba246d71dc40361677493629972ce3883048c3d02010adc42bda22962a1a2d",
+    "classification.csv.gz": "e946b552f4056dfc977707be0674609832c3f64332a22d69dc0d9615e7aae663",
+    "connections.csv.gz": "d49dd692e59e153aa3c83f5257bfc0eff51247b86d7bb183386c6d1622c70fc9"
+  },
+  "outputs": {
+    "fly_neurons_real.csv.gz": {
+      "rows": 139255,
+      "sha256": "478bf160b7d031810c5152593dc4d0e6a1b616018d3727ed6f244ca9a6c36c80"
+    },
+    "fly_synapses_real.csv.gz": {
+      "rows": 3869878,
+      "represented_synapses": 34153566,
+      "sha256": "ab4f4edcfc03fa99a0ee5b29a550a0e7313e46ad238648bb22973c54163ce537"
+    }
+  }
+}

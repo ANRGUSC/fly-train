@@ -1,0 +1,39 @@
+{
+  "graph_sha256": "2179f9e58dac10ea204d3fef00b46e5e2f74bbf1ae3b06b06b191c1ff3198a97",
+  "reference": "experiments/dng02_trial4_yaw_reversal_20261120/runs/reference/baseline__t314159__n7.npz",
+  "visual_cache": "experiments/dng02_trial4_yaw_reversal_20261120/visual_cache/texture_314159.npz",
+  "comparisons": [
+    {
+      "condition": "static",
+      "exact_per_cell_frame_match": true,
+      "different_cell_frames": 0,
+      "total_expected_spikes": 6248,
+      "total_replayed_spikes": 6248,
+      "finite_final_voltage": true
+    },
+    {
+      "condition": "yaw_right",
+      "exact_per_cell_frame_match": true,
+      "different_cell_frames": 0,
+      "total_expected_spikes": 6472,
+      "total_replayed_spikes": 6472,
+      "finite_final_voltage": true
+    },
+    {
+      "condition": "yaw_left",
+      "exact_per_cell_frame_match": true,
+      "different_cell_frames": 0,
+      "total_expected_spikes": 6673,
+      "total_replayed_spikes": 6673,
+      "finite_final_voltage": true
+    },
+    {
+      "condition": "regressive",
+      "exact_per_cell_frame_match": true,
+      "different_cell_frames": 0,
+      "total_expected_spikes": 6374,
+      "total_replayed_spikes": 6374,
+      "finite_final_voltage": true
+    }
+  ]
+}

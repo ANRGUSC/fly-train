@@ -1,0 +1,22 @@
+{
+  "simulator_profile": "propagation",
+  "weight_mode": "edge_counts",
+  "neural_step_s": 0.001,
+  "visual_frame_s": 0.02,
+  "rest_and_reset_voltage_v": -0.052,
+  "baseline_threshold_v": -0.045,
+  "membrane_time_constant_s": 0.02,
+  "synaptic_time_constant_s": 0.005,
+  "refractory_s": 0.0022,
+  "photoreceptor_refractory_s": 0.0,
+  "input_resistance_ohm": 10000000,
+  "unit_synaptic_pulse_v": 0.000275,
+  "synaptic_gain": 5.6,
+  "descending_neuron_input_gain": 5.0,
+  "inhibitory_reversal_v": null,
+  "visual_release_hz": {"offset": 10.0, "gain": 20.0, "min": 0.0, "max": 150.0},
+  "surrogate": {"function": "fast_sigmoid", "slope": 25, "voltage_scale_v": 0.007},
+  "calcium_proxy": {"time_constant_s": 0.3, "gain": 1.0, "fluorescence_floor": 5.0},
+  "pilot_threshold_shift_bounds_v": [-0.002, 0.002],
+  "bias_bounds_a": [-2e-10, 2e-10]
+}
