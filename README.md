@@ -70,3 +70,7 @@ python -m flybrain.generate_inputs --texture 640001 --out runs/visual/640001.npz
 To include a new texture in an experiment, place its file under `visual/<split>/<seed>.npz` in your dataset folder and use a copy of the protocol with updated texture IDs. Provide all conditions required by that split. Keep the new data and outputs separate from the published dataset when comparing protocols.
 
 [Data sources and licenses](DATA_SOURCES.md) · [Historical training history](reference/training.jsonl) · [Historical development results](reference/development_summary.json)
+
+## License
+
+The [BSD 3-Clause License](LICENSE) covers original project code only. For datasets, models, and other third-party material, see [Data sources and attribution](DATA_SOURCES.md).
