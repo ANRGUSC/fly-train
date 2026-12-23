@@ -29,6 +29,7 @@ def pack(study, target):
         with (out/'optimizer.jsonl').open('w') as steps:
             for path in sorted(result.glob('f*.json')):
                 info=read(path)
+                if '_probe' in path.stem: continue
                 if 'trace_sha256' not in info and 'digest' not in info:
                     if path.name.endswith(('_sensitivity.json','_terminal.json')):
                         shutil.copyfile(path,out/path.name)
@@ -45,7 +46,7 @@ def pack(study, target):
         data={}
         for path in sorted(result.glob('f*.json')):
             info=read(path)
-            if 'digest' not in info: continue
+            if 'digest' not in info or '_probe' in path.stem: continue
             with np.load(path.with_suffix('.npz')) as z:
                 for key in ('texture','seed','spikes','vmin','vmax','flagged_groups'):
                     data[path.stem+'__'+key]=z[key]

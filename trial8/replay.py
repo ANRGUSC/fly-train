@@ -27,6 +27,9 @@ def verify(version, directory):
         check(base/name,mark)
     for name,mark in v['assets'].items():
         check(ROOT/'dng02_trial7_study/provenance'/name,mark)
+    if 'channels_sha256' in v:
+        check(base/'channels.json',v['channels_sha256'])
+        check(base/'initial.json',v['initial_checkpoint_sha256'])
     check(base/'approval.json',v['approval_sha256'])
     check(base/'vision_reference.json',v['entry_reference'])
     manifest=ROOT/'dng02_trial7_design/development.json'
@@ -106,5 +109,6 @@ if __name__=='__main__':
     torch.set_num_threads(1)
     folds=verify('v2','dng02_trial8')
     verify('v3','dng02_trial8_followup')
+    verify('v4','dng02_trial8_expanded')
     for arm in ('secondary','primary'):
         replay(arm,folds)

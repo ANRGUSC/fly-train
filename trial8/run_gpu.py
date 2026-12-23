@@ -3,7 +3,7 @@ import argparse, fcntl, os, subprocess, sys, time, zipfile
 from pathlib import Path
 
 ROOT=Path(__file__).resolve().parent
-STUDIES={'v2':'dng02_trial8','v3':'dng02_trial8_followup'}
+STUDIES={'v2':'dng02_trial8','v3':'dng02_trial8_followup','v4':'dng02_trial8_expanded'}
 def main():
     if not __debug__ or os.environ.get('PYTHONOPTIMIZE'):
         raise SystemExit('Disable Python optimization to enable integrity checks')

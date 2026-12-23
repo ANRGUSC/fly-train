@@ -32,3 +32,8 @@ for arm in ['secondary','primary']:
         assert z.files==list(y)
         for name in y: np.testing.assert_array_equal(z[name],y[name])
 print('Verified signed graph, 11,822 entry joins, 25 DNg02 assignments and both target exports')
+
+channels=read(ROOT/'dng02_trial8_expanded/channels.json')
+assert m.primary_type.str.fullmatch('T[45][abcd]').all()
+np.testing.assert_array_equal(channels,['abcd'.index(x[-1])+1 for x in m.primary_type])
+print('Verified all v4 T4/T5 channel assignments')
