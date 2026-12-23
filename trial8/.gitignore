@@ -1,0 +1,4 @@
+/dng02_trial8*/secondary/
+/dng02_trial8*/primary/
+*.lock
+.pytest_cache/

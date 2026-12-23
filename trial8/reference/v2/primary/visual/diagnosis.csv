@@ -1,0 +1,11 @@
+offset,source,measure,method,left_weight,right_weight,left_prefers_R_and_right_prefers_L,R_dominates_yawleft,L_dominates_yawright,paired_order
+10,T4b,entry,raw,1.0,1.0,80,74,74,68
+10,T5b,entry,raw,1.0,1.0,79,68,69,57
+10,H2,exc,raw,1.0,1.0,80,80,10,10
+10,H2,exc,v2,0.22646514998937667,0.17944511997615537,80,79,49,48
+10,H2,exc,uniform_input,0.00013442667025137788,7.739938080495357e-05,80,64,77,61
+5,T4b,entry,raw,1.0,1.0,80,76,79,75
+5,T5b,entry,raw,1.0,1.0,79,68,69,57
+5,H2,exc,raw,1.0,1.0,80,80,7,7
+5,H2,exc,v2,0.22646514998937667,0.17944511997615537,80,80,47,47
+5,H2,exc,uniform_input,0.00013442667025137788,7.739938080495357e-05,80,64,79,63

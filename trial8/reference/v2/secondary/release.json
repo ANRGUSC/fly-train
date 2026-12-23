@@ -1,0 +1,28 @@
+{
+  "arm": "secondary",
+  "files": {
+    "circuit.cu": "240665766677e99378650a72436de8cce132a8c22e1315f767ebd422877228ba",
+    "design.py": "a79978fd03da4b87865bd48b71d057736d84a8bd02ee2a384bb11e97d4dda687",
+    "development.json": "e32a0f2ef2af814990e2b9f1a4288a3cc177452384a2f87c574f458dcfe8c00c",
+    "development_plan.json": "b68276043d7c1390bc408d1037d1d59e9f80022de87dadd514b489b0ff1b8af5",
+    "engine.py": "5005b5062da25172b5b5d08fde471cf5ab4fc7cfe536d9ae14dc8bb0806da37b",
+    "fixture.npz": "e4e50b4a14be8788d52a99c834f68f83f7c42ef76dcf61bded90e771feb35ce4",
+    "graph.npz": "da86612bef594c19ad340949cc9ac31e7842a2d0fbd94dab85750a24ad7428b9",
+    "hard.py": "28e35f92b75c76d537f4f9cddb5b7f439770aefdee07df71e731802d17e3b825",
+    "job.py": "a8dd2cb40a870f480d4006d01719cecd8c67a27776e52ef0dfcbfb7bdfe6c34c",
+    "prepare.py": "f625cec918ccff1d3b518515d5b7d253745b74162a76155f8e44375d6d2b8f69",
+    "score.py": "560a5120597bfd828ee3ae534acc4b737402975e2956236fc11d1cbb73804b15",
+    "secondary.npz": "2eb93785bf9fdbaf9faa218dc887d8ee96575a79e9f211a1b60a63817e801d77",
+    "snapshot.py": "593ec8c7f73c791e1495d8504041ab568c587965bca7dac9c5bb2c11da85b8cb",
+    "solver.py": "e479c89d5b69c5a166d9eea98fd7582c97745a3cfe81baf1937497b5f04679a9",
+    "static.npz": "969afb9b8fa03b3cd1c824d04181c99f65b1495ab81fc4f9f0aef06aa26aa089",
+    "stream.py": "4956d737b70e3a4e09237644504291a40a31b08551f064bd3dffce62fb229de9",
+    "trial7_inputs.py": "4bfd5739c1dd9e18ee79443732e391614fd29200fa02100b968e53ff2b8fcc49",
+    "verify.py": "d02595072f7975cb4aee291eeaa2c21876d3c110c15969c869a28f5b7cadbf38",
+    "vision.npz": "86a11075b7ee29d7ac111d8649ccb474a3bd89ed1c780fb163f46f5d63c4da5e",
+    "vision_reference.json": "78b23827494bbe78585d2510178710fabf990f7cd3046be93e98809c6eee22ac",
+    "visual.py": "757c721d7c5cc589e50c0128d7b6ba43c266330188d084f60e0d7af19e91a861",
+    "worker.py": "f7480be0317454176cc7e2003d55a0a2ab2cdf13e9f1b7e0387fe3ee4e82e9b6"
+  },
+  "registry": "4e23a4f8234ba2eddeca61d5ffaeb90b2d9c8dfcdacbf3c601afd95a9b876c94"
+}

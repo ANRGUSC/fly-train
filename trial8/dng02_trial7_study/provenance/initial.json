@@ -1,0 +1,32 @@
+{
+  "adam_m": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "adam_v": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "excitatory": 0,
+  "inhibitory": 0,
+  "log_gains": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "refractory": 0,
+  "spikes": 0,
+  "step": 0,
+  "voltage_mv": -52
+}

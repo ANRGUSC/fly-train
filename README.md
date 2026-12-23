@@ -1,5 +1,7 @@
 # FlyTrain · DNg02 supervised training
 
+**[Trial 8 replication package](trial8/README.md)** includes the full development code, frozen inputs, cross-validation results and a CPU replay of the optimizer and neural endpoints.
+
 Reproduce the Trial 6 pilot with frozen binocular **FlyVis 1.2.0** motion responses, the **FlyWire FAFB v783** connectome, and a **snnTorch** spiking model. All eight T4/T5 channels feed 11,822 mapped cells on the 139,255 neuron graph. The output is the firing of 13 left and 12 right DNg02 cells. The calcium traces used for supervision are from Namiki et al., Figure 4D.
 
 The optimized pilot parameter is a firing threshold shared by all 25 DNg02 cells. It moved from **−45.000 mV to −45.279 mV**. Both models passed **0/2** locked yaw reversal tests, and the fitted threshold slightly worsened locked calcium error. This release reproduces the completed small pilot with one yaw holdout. [Reference results](reference/locked_summary.json)

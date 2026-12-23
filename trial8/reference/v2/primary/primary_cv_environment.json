@@ -1,0 +1,18 @@
+{
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "torch": "2.14.1+cu130",
+  "numpy": "2.4.6",
+  "cupy": "14.0.1",
+  "cuda": 13000,
+  "gpu": "name, driver_version, memory.total [MiB]\nTesla T4, 580.82.07, 15360 MiB",
+  "plan": {
+    "arm": "primary",
+    "phase": "development",
+    "secondary_decision_sha256": "3ff5f31c9edc6e316dae24315cf582ab73508224e6f2557daf640381352d0e17",
+    "seconds": 37800,
+    "stage": "cv"
+  },
+  "start": 1797928619.868785,
+  "deadline": 1797960309.423254
+}
