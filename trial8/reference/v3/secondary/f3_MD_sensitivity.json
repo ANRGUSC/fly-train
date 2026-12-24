@@ -1,0 +1,20 @@
+{
+  "texture": [
+    77000075,
+    77000049,
+    77000100,
+    77000053
+  ],
+  "singular_values": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "norms": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "condition_number": null,
+  "flag": true
+}

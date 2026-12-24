@@ -1,0 +1,18 @@
+{
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "torch": "2.14.1+cu130",
+  "numpy": "2.4.6",
+  "cupy": "14.0.1",
+  "cuda": 13000,
+  "gpu": "name, driver_version, memory.total [MiB]\nTesla T4, 580.82.07, 15360 MiB",
+  "plan": {
+    "arm": "secondary",
+    "phase": "development",
+    "secondary_decision_sha256": null,
+    "seconds": 37800,
+    "stage": "cv"
+  },
+  "start": 1798084544.021908,
+  "deadline": 1798117589.8902907
+}

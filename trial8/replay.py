@@ -1,11 +1,13 @@
 """Offline replay of development scores and all accepted Adam state transitions."""
-import csv, hashlib, json, sys
+import csv, hashlib, json, sys, subprocess
 from pathlib import Path
 import numpy as np
 import torch
 
 ROOT=Path(__file__).resolve().parent
-sys.path.insert(0,str(ROOT/'dng02_trial8/src'))
+STUDIES={'v2':'dng02_trial8','v3':'dng02_trial8_followup','v4':'dng02_trial8_expanded'}
+VERSION=sys.argv[1] if __name__=='__main__' and len(sys.argv)>1 else 'v2'
+sys.path.insert(0,str(ROOT/STUDIES[VERSION]/'src'))
 from hard import exact
 from score import observe, endpoint
 from worker import decision, adam, seeded_batches
@@ -47,18 +49,25 @@ def replay_optimizer(d,folds):
     index={(r['prefix'],r['step']):r for r in rows}
     count=0
     for tag,(size,_,_) in models.items():
-        for f in folds:
+        schedule=list(folds)
+        if (d/f'f0_M{tag}_terminal.json').exists():
+            schedule.append(dict(id=0,train=sorted(t for f in folds for t in f['validation'])))
+        for f in schedule:
             n=f['id']
             prefix=f'f{n}_M{tag}'
             x,m,v=[np.zeros(size) for _ in range(3)]
             j=0
-            for ep,seed in enumerate([1,3,5],1):
+            seeds=[1,3,5] if n else [1,3,5,7]
+            passes=1 if VERSION=='v4' else len(seeds)
+            total=passes*len(f['train'])//4
+            for ep in range(1,passes+1):
                 for batch in seeded_batches(f['train'],n,ep):
                     j+=1
+                    seed=seeds[(j-1)%len(seeds)] if VERSION=='v4' else seeds[ep-1]
                     r=index[prefix,j]
                     assert r['textures']==batch and r['seed']==seed
                     np.testing.assert_allclose(r['gains'],np.exp(x))
-                    x,m,v,norm,eta=adam(x,m,v,np.asarray(r['gradient']),j,45)
+                    x,m,v,norm,eta=adam(x,m,v,np.asarray(r['gradient']),j,total)
                     for label,z in [('theta',x),('m',m),('v',v),('post_update_gains',np.exp(x)),('norm',norm),('eta',eta)]:
                         np.testing.assert_allclose(r[label],z,rtol=1e-7,atol=1e-9)
                     count+=1
@@ -67,7 +76,7 @@ def replay_optimizer(d,folds):
     return count
 
 def replay(arm,folds):
-    d=ROOT/'reference/v2'/arm
+    d=ROOT/'reference'/VERSION/arm
     steps=replay_optimizer(d,folds)
     axes=read(d/'axes.json')
     names=axes['conditions']
@@ -79,7 +88,8 @@ def replay(arm,folds):
     with np.load(d/'evaluation.npz') as data, (d/'analysis/scores.csv').open() as csv_file:
         for r in csv.DictReader(csv_file):
             model=r['model']
-            key='0' if model=='M0' else f'M{model}_epoch3' if model in models else model
+            epoch=1 if VERSION=='v4' else 3
+            key='0' if model=='M0' else f'M{model}_epoch{epoch}' if model in models else model
             stems=[f"f{f['id']}_{key}_{i:02d}" for f in folds for i in range(5)]
             assert not seen.intersection(stems)
             seen.update(stems)
@@ -107,8 +117,11 @@ def replay(arm,folds):
 if __name__=='__main__':
     if not __debug__: raise SystemExit('Run without Python optimization')
     torch.set_num_threads(1)
-    folds=verify('v2','dng02_trial8')
-    verify('v3','dng02_trial8_followup')
-    verify('v4','dng02_trial8_expanded')
-    for arm in ('secondary','primary'):
-        replay(arm,folds)
+    if len(sys.argv)==1:
+        for version in STUDIES:
+            subprocess.run([sys.executable,__file__,version],check=True)
+    else:
+        folds=verify(VERSION,STUDIES[VERSION])
+        for arm in ('secondary','primary'):
+            if (ROOT/'reference'/VERSION/arm/'verified.json').is_file():
+                replay(arm,folds)

@@ -6,8 +6,9 @@ import numpy as np
 def read(p):
     return json.loads(p.read_text())
 
-def pack(study, target):
-    for arm in ['secondary','primary']:
+def pack(study, target, arms):
+    for arm in arms:
+        assert arm in ('secondary','primary')
         home=study/arm
         result=home/'results'/arm
         out=target/arm
@@ -53,4 +54,4 @@ def pack(study, target):
         np.savez_compressed(out/'evaluation.npz',**data)
         print(arm,nstep,nbatch,flush=True)
 if __name__=='__main__':
-    pack(Path(sys.argv[1]).resolve(),Path(sys.argv[2]).resolve())
+    pack(Path(sys.argv[1]).resolve(),Path(sys.argv[2]).resolve(),sys.argv[3:] or ['secondary','primary'])
