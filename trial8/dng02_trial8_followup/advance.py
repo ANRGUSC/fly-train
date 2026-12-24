@@ -8,10 +8,21 @@ def await_wake():
     if sys.platform!='darwin':return
     start=None
     previous=None
+    warning=False
     while True:
         now=time.time()
         state=subprocess.check_output(['/usr/sbin/ioreg','-r','-k','AppleClamshellState','-d','1'],text=True)
         open_lid='"AppleClamshellState" = No' in state
+        # A fresh assignment must survive setup and at least one synchronized shard.
+        # No power-management settings are changed.
+        power=subprocess.check_output(['/usr/bin/pmset','-g','batt'],text=True)
+        import re
+        percent=re.search(r'(\d+)%',power)
+        low=bool(percent and int(percent[1])<20 and 'discharging' in power)
+        if low and not warning:
+            print('Low battery and discharging. Waiting without a GPU assignment.',flush=True)
+            warning=True
+        if low:open_lid=False
         if not open_lid or (previous is not None and now-previous>25):
             start=None
         if open_lid and start is None:
@@ -65,7 +76,7 @@ def proceed(arm):
         m=account()
         if m['sessions'] or m['balance']<=10:raise RuntimeError('Check allocations and remaining credits')
         print(time.time(),arm,'verified pairs before allocation',before,m,flush=True)
-        for gpu in ('L4','T4','A100'):
+        for gpu in ('T4','L4'):
             try:
                 run(arm,gpu)
                 break

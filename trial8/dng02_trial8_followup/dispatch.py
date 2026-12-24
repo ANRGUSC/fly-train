@@ -50,7 +50,13 @@ def cli(*args,code='',timeout=240):
         raise RuntimeError('Colab '+str(args[0])+' failed '+str(p.returncode)+' '+str(codes[-3:])+' '+str(reasons))
     return p.stdout
 def account():
-    s=cli('usage',timeout=60)
+    for attempt in range(8):
+        try:
+            s=cli('usage',timeout=40)
+            break
+        except (RuntimeError,subprocess.TimeoutExpired):
+            if attempt==7:raise
+            time.sleep(min(10+attempt*10,45))
     def get(k):return float(re.search(k+r'\s*([\d.]+)',s).group(1))
     return dict(balance=get('Current balance:'),rate=get('Usage rate:'),sessions=int(get('Active assignments:')))
 def boot(name,pack,digest,arm,seconds):
@@ -75,6 +81,8 @@ setup8()
     if not ready:raise RuntimeError('Missing deployment receipt')
     print(ready[-1],flush=True)
     restore(name,arm)
+    from cache_loader import prefill
+    prefill(here,arm,name,W,cli)
     code=f"""import sys
 sys.path.insert(0,{W!r})
 from stream import stream

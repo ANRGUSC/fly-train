@@ -2,3 +2,4 @@
 /dng02_trial8*/primary/
 *.lock
 .pytest_cache/
+/dng02_trial8_followup/development_cache/
